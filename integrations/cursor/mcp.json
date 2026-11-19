@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcp-forge": {
+      "command": "npx",
+      "args": ["-y", "mcp-forge"],
+      "env": {}
+    }
+  }
+}

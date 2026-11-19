@@ -1,0 +1,58 @@
+{
+  "name": "mcp-forge",
+  "version": "1.0.0",
+  "description": "MCP Plugin Ecosystem Builder - Complete development, testing, deployment platform for MCP servers",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "plugin",
+    "ecosystem",
+    "developer-tools",
+    "ai-agents"
+  ],
+  "author": "MCP-Forge Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mcp-forge/mcp-forge.git"
+  },
+  "homepage": "https://github.com/mcp-forge/mcp-forge#readme",
+  "bugs": {
+    "url": "https://github.com/mcp-forge/mcp-forge/issues"
+  },
+  "bin": {
+    "mcp-forge": "./cli/index.js"
+  },
+  "files": [
+    "cli",
+    "packages",
+    "templates"
+  ],
+  "main": "cli/index.js",
+  "scripts": {
+    "start": "node cli/index.js",
+    "dev": "node cli/index.js --dev",
+    "test": "node test/run-tests.js",
+    "audit": "node scripts/audit.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "fastify": "^5.12.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "minimist": "^1.2.8",
+    "commander": "^12.0.0",
+    "chokidar": "^3.6.0",
+    "yaml": "^2.4.0",
+    "handlebars": ">=4.7.10"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "nodemon": "^3.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
