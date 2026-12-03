@@ -1,6 +1,6 @@
 # MCP-Forge - MCP Plugin Ecosystem Builder
 
-> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/mcp-forge` is released.
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Source version is 1.0.0. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/mcp-forge` is released.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
